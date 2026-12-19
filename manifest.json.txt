@@ -1,0 +1,18 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "friendly-queijadas-0afee4.netlify",
+  "orientation": "portrait",
+  "scope": "/",
+  "short_name": "friendly-queijadas-0afee4.netlify",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "lang": "en",
+  "display_override": [
+    "standalone",
+    "window-controls-overlay",
+    "minimal-ui",
+    "browser"
+  ]
+}
